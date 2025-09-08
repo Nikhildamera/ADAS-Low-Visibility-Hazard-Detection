@@ -1,0 +1,137 @@
+# Dataset files - too large for git
+KITTI/train/images/
+KITTI/valid/images/
+KITTI/test/images/
+KITTI/train/labels/
+KITTI/valid/labels/
+KITTI/test/labels/
+
+# Keep dataset structure files
+!KITTI/data.yaml
+!KITTI/README*.txt
+
+# Model outputs and checkpoints
+models/
+checkpoints/
+logs/
+runs/
+tensorboard_logs/
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.ckpt
+*.pth
+*.pt
+*.pkl
+*.pickle
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large data files
+*.npy
+*.npz
+*.csv
+*.json
+*.xml
+*.zip
+*.tar.gz
+*.rar
+
+# TensorFlow/Keras
+*.tfrec
+*.tfrecord
+saved_model/
+*.index
+*.meta
+*.data-*
+
+# Matplotlib/Seaborn cache
+.matplotlib/
+.cache/
+
+# System files
+.tmp/
+temp/
+*.log
+*.tmp
+
+# Documentation builds
+docs/_build/
+site/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Pytest
+.pytest_cache/
+.cache
+
+# MLflow
+mlruns/
+
+# Weights & Biases
+wandb/
+
+# DVC
+.dvc/
+*.dvc
+
+# Experiment outputs
+experiments/
+outputs/
+results/
+visualizations/
+plots/
+figures/
